@@ -1,0 +1,6 @@
+{
+  "name": "BreatheWise",
+  "description": "Air pollution awareness and daily routine assistant prototype helping households navigate local air quality, indoor air practices, and lower-emission habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
